@@ -6,6 +6,8 @@ A tiny macOS app that flushes your DNS cache with one click.
 
 Made by [Claude](https://www.anthropic.com) with the help of Yosemite Arriaga, made for the Monochrome project.
 
+<img width="472" height="564" alt="Screenshot 2026-11-29 at 9 08 09 PM" src="https://github.com/user-attachments/assets/54813f86-47a6-4525-81ea-851f0c156739" />
+
 Press **Flush**, approve the administrator prompt, and DNSflusher runs:
 
 ```
