@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="AppIcon-iOS-Default-1024@1x" src="https://github.com/user-attachments/assets/6be8ce0f-3ce7-4620-90e2-f05ac458dba3" />
+<img width="124" height="124" alt="AppIcon-iOS-Default-1024@1x" src="https://github.com/user-attachments/assets/6be8ce0f-3ce7-4620-90e2-f05ac458dba3" />
 
 # DNSflusher
 
