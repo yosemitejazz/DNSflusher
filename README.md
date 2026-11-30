@@ -45,13 +45,12 @@ cd DNSflusher
 ./build.sh
 ```
 
-This creates a universal `DNSflusher.app` in the same folder. To use your own icon, replace `icon.png` (1024x1024), or add an `AppIcon.icns`, or an Icon Composer `AppIcon.icon` file next to `build.sh` before building.
+This creates a universal `DNSflusher.app` in the same folder.
 
 ## Privacy and safety
 
 - The administrator prompt comes from macOS. DNSflusher never sees your password.
 - The app only runs the two commands shown above. The full source is in `DNSflusher.swift`.
-- The log stays on your Mac and contains no personal data beyond your macOS version and the app location.
 
 ## Troubleshooting
 
