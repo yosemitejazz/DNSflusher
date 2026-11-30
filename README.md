@@ -57,12 +57,4 @@ This creates a universal `DNSflusher.app` in the same folder. To use your own ic
 
 If a flush fails, click **Show Log** in the app (or open `~/Library/Logs/DNSflusher/DNSflusher.log`) and include the last lines when you open an issue.
 
-## Notes for maintainers
 
-To publish a release, build the app and zip it:
-
-```
-ditto -c -k --keepParent DNSflusher.app DNSflusher.zip
-```
-
-Then attach `DNSflusher.zip` to a new GitHub release.
