@@ -1,2 +1,64 @@
 # DNSflusher
-A utility for flushing your Mac's DNS cache in one click.
+
+A tiny macOS app that flushes your DNS cache with one click.
+
+Made by [Claude](https://www.anthropic.com) with the help of Yosemite Arriaga, made for the Monochrome project.
+
+Press **Flush**, approve the administrator prompt, and DNSflusher runs:
+
+```
+dscacheutil -flushcache && killall -HUP mDNSResponder
+```
+
+- Works on **Intel and Apple Silicon** Macs (universal app)
+- Requires **macOS 13 (Ventura) or later**
+- One small window, no background processes, no network access
+- Keeps a log at `~/Library/Logs/DNSflusher/DNSflusher.log`
+
+**Website:** https://YOUR-USERNAME.github.io/DNSflusher/
+
+## Install
+
+### Option 1: Download
+
+1. Download `DNSflusher.zip` from the [latest release](https://github.com/YOUR-USERNAME/DNSflusher/releases/latest) and unzip it.
+2. Drag `DNSflusher.app` to your Applications folder.
+3. Open it. Because the app is not notarized by Apple, macOS will block it the first time. Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway**.
+
+If macOS still refuses to open it, run this in Terminal and try again:
+
+```
+xattr -cr /Applications/DNSflusher.app
+```
+
+### Option 2: Build it yourself
+
+You need the Xcode Command Line Tools (`xcode-select --install`).
+
+```
+git clone https://github.com/YOUR-USERNAME/DNSflusher.git
+cd DNSflusher
+./build.sh
+```
+
+This creates a universal `DNSflusher.app` in the same folder. To use your own icon, replace `icon.png` (1024x1024), or add an `AppIcon.icns`, or an Icon Composer `AppIcon.icon` file next to `build.sh` before building.
+
+## Privacy and safety
+
+- The administrator prompt comes from macOS. DNSflusher never sees your password.
+- The app only runs the two commands shown above. The full source is in `DNSflusher.swift`.
+- The log stays on your Mac and contains no personal data beyond your macOS version and the app location.
+
+## Troubleshooting
+
+If a flush fails, click **Show Log** in the app (or open `~/Library/Logs/DNSflusher/DNSflusher.log`) and include the last lines when you open an issue.
+
+## Notes for maintainers
+
+To publish a release, build the app and zip it:
+
+```
+ditto -c -k --keepParent DNSflusher.app DNSflusher.zip
+```
+
+Then attach `DNSflusher.zip` to a new GitHub release.
