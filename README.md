@@ -15,13 +15,13 @@ dscacheutil -flushcache && killall -HUP mDNSResponder
 - One small window, no background processes, no network access
 - Keeps a log at `~/Library/Logs/DNSflusher/DNSflusher.log`
 
-**Website:** https://YOUR-USERNAME.github.io/DNSflusher/
+**Website:** https://yosemitejazz.github.io/DNSflusher/
 
 ## Install
 
 ### Option 1: Download
 
-1. Download `DNSflusher.zip` from the [latest release](https://github.com/YOUR-USERNAME/DNSflusher/releases/latest) and unzip it.
+1. Download `DNSflusher.zip` from the [latest release](https://github.com/yosemitejazz/DNSflusher/releases/latest) and unzip it.
 2. Drag `DNSflusher.app` to your Applications folder.
 3. Open it. Because the app is not notarized by Apple, macOS will block it the first time. Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway**.
 
@@ -36,7 +36,7 @@ xattr -cr /Applications/DNSflusher.app
 You need the Xcode Command Line Tools (`xcode-select --install`).
 
 ```
-git clone https://github.com/YOUR-USERNAME/DNSflusher.git
+git clone https://github.com/yosemitejazz/DNSflusher.git
 cd DNSflusher
 ./build.sh
 ```
